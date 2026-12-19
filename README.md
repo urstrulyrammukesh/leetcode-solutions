@@ -11,6 +11,7 @@
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | Linked List | O(n) | O(1) | [206_reverse_linked_list.cpp](206_reverse_linked_list.cpp) |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Prefix / Suffix Product | O(n) | O(1) | [238_product_of_array_except_self.cpp](238_product_of_array_except_self.cpp) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Binary Search | O(log n) | O(1) | [704_binary_search.cpp](704_binary_search.cpp) |
+| 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) ⭐ Daily 19 Dec 2026 | Easy | String | O(n) | O(n) | [1961_check_if_string_is_a_prefix_of_array.cpp](1961_check_if_string_is_a_prefix_of_array.cpp) |
 | 3500 | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) ⭐ Daily 18 Dec 2026 | Hard | DP / Prefix Sum | O(n²) | O(n) | [3500_minimum_cost_to_divide_array_into_subarrays.cpp](3500_minimum_cost_to_divide_array_into_subarrays.cpp) |
 
 ## Run the local tests (works with g++ or clang++)
